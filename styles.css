@@ -1,0 +1,16 @@
+body {
+    background-image: url(../media/Bangui_Bay_Wind_Farm.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+p {
+    margin-right: 30%;
+    font-size:x-large;
+}
+table, th, td{
+    border: 2px solid black;
+    border-collapse: collapse;
+    background-color:cornflowerblue;
+}
